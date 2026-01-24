@@ -1,7 +1,7 @@
 // redirect.ts
 
 // Define the redirect URL
-const redirectUrl = "https://accessible-stage-375133.framer.app"; // Replace with the URL you want to redirect to
+const redirectUrl = "https://mylobewithyou.framer.website"; // Replace with the URL you want to redirect to
 
 // Handle the request
 addEventListener("fetch", (event) => {
